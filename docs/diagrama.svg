@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="960" height="560" rx="14" fill="#0b1120"/>
+
+  <text x="32" y="46" fill="#e2e8f0" font-size="22" font-weight="700">Painel Nexus: login por turno e TV travada</text>
+  <text x="32" y="70" fill="#94a3b8" font-size="14">Um PC, duas telas: o operador trabalha na tela 1; a TV mostra o painel de produção sempre logado e ninguém mexe nela.</text>
+
+  <!-- Tela 1 -->
+  <rect x="40" y="108" width="260" height="160" rx="10" fill="#111a2e" stroke="#22c55e" stroke-width="2"/>
+  <text x="170" y="178" fill="#86efac" font-size="16" font-weight="600" text-anchor="middle">Tela 1 · operador</text>
+  <text x="170" y="202" fill="#94a3b8" font-size="13" text-anchor="middle">livre para trabalhar</text>
+  <rect x="150" y="268" width="40" height="16" fill="#1e2a44"/>
+  <rect x="120" y="284" width="100" height="8" rx="4" fill="#1e2a44"/>
+
+  <!-- Tela 2 -->
+  <rect x="330" y="108" width="260" height="160" rx="10" fill="#111a2e" stroke="#ef4444" stroke-width="2"/>
+  <rect x="346" y="124" width="228" height="20" rx="4" fill="#1e2a44"/>
+  <rect x="346" y="152" width="108" height="60" rx="4" fill="#1e3a5f"/>
+  <rect x="466" y="152" width="108" height="60" rx="4" fill="#1e3a5f"/>
+  <text x="460" y="236" fill="#e2e8f0" font-size="15" font-weight="600" text-anchor="middle">Tela 2 · TV do painel</text>
+  <text x="460" y="256" fill="#94a3b8" font-size="12" text-anchor="middle">painel de produção em tela cheia</text>
+  <rect x="520" y="96" width="82" height="24" rx="12" fill="#7f1d1d" stroke="#ef4444"/>
+  <text x="561" y="113" fill="#fecaca" font-size="12" font-weight="700" text-anchor="middle">TRAVADA</text>
+  <rect x="440" y="268" width="40" height="16" fill="#1e2a44"/>
+  <rect x="410" y="284" width="100" height="8" rx="4" fill="#1e2a44"/>
+
+  <!-- Como trava -->
+  <text x="40" y="330" fill="#e2e8f0" font-size="14" font-weight="600">Como a TV fica travada</text>
+  <g font-size="13" fill="#94a3b8">
+    <text x="40" y="356">• o mouse fica preso na tela 1</text>
+    <text x="40" y="378">• uma camada invisível bloqueia cliques na TV</text>
+    <text x="40" y="400">• o painel nunca recebe foco (nem por Alt+Tab)</text>
+    <text x="330" y="356">• Win+P bloqueado</text>
+    <text x="330" y="378">• janela arrastada para a TV volta</text>
+    <text x="330" y="400">• se o painel fechar, reabre e loga de novo</text>
+  </g>
+
+  <!-- Automação -->
+  <rect x="650" y="96" width="278" height="50" rx="10" fill="#111a2e" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="789" y="126" fill="#c4b5fd" font-size="14" font-weight="600" text-anchor="middle">Tarefa agendada · ao entrar no Windows</text>
+
+  <rect x="650" y="174" width="278" height="58" rx="10" fill="#111a2e" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="789" y="199" fill="#93c5fd" font-size="14" font-weight="600" text-anchor="middle">NexusPainel.ahk (AutoHotkey v2)</text>
+  <text x="789" y="219" fill="#94a3b8" font-size="12" text-anchor="middle">abre, trava a TV, troca de turno, atalhos da TI</text>
+
+  <rect x="650" y="260" width="278" height="58" rx="10" fill="#111a2e" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="789" y="285" fill="#93c5fd" font-size="14" font-weight="600" text-anchor="middle">login-nexus.ps1</text>
+  <text x="789" y="305" fill="#94a3b8" font-size="12" text-anchor="middle">preenche o login por dentro do Edge (DevTools)</text>
+
+  <rect x="650" y="346" width="278" height="70" rx="10" fill="#111a2e" stroke="#22d3ee" stroke-dasharray="5 4" stroke-width="1.5"/>
+  <text x="789" y="372" fill="#67e8f9" font-size="14" font-weight="600" text-anchor="middle">Gerenciador de Credenciais</text>
+  <text x="789" y="394" fill="#94a3b8" font-size="12" text-anchor="middle">Nexus_Dia · Nexus_Noite · Nexus_TI</text>
+
+  <g stroke="#64748b" stroke-width="2" fill="none">
+    <line x1="789" y1="146" x2="789" y2="170" marker-end="url(#seta)"/>
+    <line x1="789" y1="232" x2="789" y2="256" marker-end="url(#seta)"/>
+    <line x1="789" y1="346" x2="789" y2="322" marker-end="url(#seta)"/>
+    <path d="M650,289 L620,289 L620,188 L594,188" marker-end="url(#seta)"/>
+  </g>
+  <text x="612" y="306" fill="#64748b" font-size="11" text-anchor="end">só 127.0.0.1</text>
+
+  <!-- Turnos -->
+  <text x="40" y="452" fill="#e2e8f0" font-size="14" font-weight="600">Turnos: o login troca sozinho às 07:00 e às 19:00</text>
+  <rect x="40" y="466" width="696" height="28" rx="6" fill="#312e81"/>
+  <rect x="243" y="466" width="348" height="28" fill="#b45309"/>
+  <text x="141" y="485" fill="#c7d2fe" font-size="12" font-weight="600" text-anchor="middle">Noite</text>
+  <text x="417" y="485" fill="#fef3c7" font-size="12" font-weight="600" text-anchor="middle">Dia (07h às 19h)</text>
+  <text x="663" y="485" fill="#c7d2fe" font-size="12" font-weight="600" text-anchor="middle">Noite</text>
+  <g font-size="11" fill="#64748b" text-anchor="middle">
+    <text x="40" y="512">00h</text><text x="243" y="512">07h</text><text x="591" y="512">19h</text><text x="736" y="512">24h</text>
+  </g>
+
+  <rect x="760" y="452" width="168" height="72" rx="10" fill="#111a2e" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="844" y="476" fill="#fcd34d" font-size="12" font-weight="600" text-anchor="middle">Ctrl+Alt+Shift+F12</text>
+  <text x="844" y="496" fill="#94a3b8" font-size="12" text-anchor="middle">+ senha da TI</text>
+  <text x="844" y="514" fill="#94a3b8" font-size="12" text-anchor="middle">destrava por 15 min</text>
+</svg>

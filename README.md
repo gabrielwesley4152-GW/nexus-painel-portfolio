@@ -4,6 +4,8 @@ Automação em **AutoHotkey v2 + PowerShell** para PCs de chão de fábrica com 
 
 > Este projeto foi desenvolvido para uso real em uma indústria. Nesta versão pública, os endereços internos foram trocados por exemplos. Senhas nunca ficam em arquivo: ficam no Gerenciador de Credenciais do Windows.
 
+![Diagrama: PC com duas telas, login por turno e TV travada](docs/diagrama.svg)
+
 ## O problema
 
 O painel de produção na TV vivia deslogado, logado com o usuário errado ou com alguém clicando nele. O login muda por turno (dia/noite), e toda vez a TI precisava ir até a máquina.
